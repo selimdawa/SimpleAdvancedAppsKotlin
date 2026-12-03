@@ -2,7 +2,7 @@
 agp = "9.5.3"
 coreKtx = "1.19.1"
 appcompat = "1.8.0"
-"2.5.0"
+kotlin = "2.5.0"
 material = "1.14.0"
 activityKtx = "1.13.0"
 fragmentKtx = "1.9.1"
